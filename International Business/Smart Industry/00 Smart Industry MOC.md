@@ -25,7 +25,7 @@ Index only. **All course facts live in [[Smart Industry - Course Info]]** — co
 - **Craft:** [[Pyramid Principle]] · [[Double Diamond]]
 
 ## Reference
-[[Assessment & Deadlines]] · [[Innovation Adoption - Evaluation Framework]] · [[Key Figures from the Readings]] · [[Literature and Sources]] · [[Course Files and Links]] · [[AI Policy]] · [[Smart Industry Glossary]]
+[[Assessment & Deadlines]] · [[Research Report - Prompt and Structure]] · [[Innovation Adoption - Evaluation Framework]] · [[Key Figures from the Readings]] · [[Literature and Sources]] · [[Course Files and Links]] · [[AI Policy]] · [[Smart Industry Glossary]]
 
 ## Folders
 `Lectures/` class notes · `Topics/` weeks · `Concepts/` atomic notes · `Reference/` admin and frameworks · `Files/` all 16 Brightspace files · `Source Text/` searchable text extracts · `Attachments/` every slide rendered as an image, plus contact sheets

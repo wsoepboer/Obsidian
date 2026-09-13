@@ -82,6 +82,9 @@ Excellent: **all processes** in all three phases, concrete and directly applicab
 > [!warning] One line on Brightspace is out of step
 > **Slides and Brightspace are leading.** On the split they agree with each other everywhere except one line: the Brightspace assessment module says the Week 4 pitch counts for **one third** and calls both hand-ins "formative". The kick-off deck says **1/2 and 1/2**, and the rubric weights (0.5 + 0.5) match the deck. Treat the deck's 50/50 as the live version and the "one third" line as a leftover, but confirm it with Boris or Dian.
 
+> [!tip] Writing it up
+> The master research document behind both decks, with the ready-to-use prompt: [[Research Report - Prompt and Structure]].
+
 ## Checklist per hand-in
 - [ ] Visual deck, keyword-level text, models visualised
 - [ ] Sources on the slides + APA bibliography mapped to parts
