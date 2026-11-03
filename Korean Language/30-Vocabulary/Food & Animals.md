@@ -13,6 +13,7 @@
 | 연어 | salmon | 08-02 |
 | 오이 | cucumber | 08-02 |
 | 토마토 | tomato | 08-02 |
+| 빵 | bread | 09-20 |
 
 ---
 
@@ -47,6 +48,7 @@
 | 밥 | rice | context |
 | 야식 | midnight snack | 09-03 |
 | 도시락 | packed lunch | 09-03 |
+| 우유 | milk | 10-25 |
 
 ---
 

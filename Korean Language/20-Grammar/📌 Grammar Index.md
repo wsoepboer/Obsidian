@@ -18,6 +18,7 @@ Core to Korean sentence structure. Used to mark grammatical relationships.
 - [[20-Grammar/Particles/Exclusivity (만)|Exclusivity]] (만)
 - [[20-Grammar/Particles/Location (에)|Location]] (에) — existence, position, destination
 - [[20-Grammar/Particles/Action Location (에서)|Action Location]] (에서) — where an action happens, "from"
+- [[20-Grammar/Particles/Time (에)|Time]] (에) — when something happens: 주말에, 월요일에
 
 ---
 
@@ -28,6 +29,8 @@ How to conjugate verbs and adjectives for different politeness levels.
 - [[20-Grammar/Verb Endings/📌 Verb Endings Overview|Verb Endings Overview]] – Quick reference
 - [[20-Grammar/Verb Endings/Formal Polite|Formal Polite]] (-습니다 / -습니까)
 - [[20-Grammar/Verb Endings/Informal Polite|Informal Polite]] (-어요 / -아요)
+- [[20-Grammar/Verb Endings/Past Tense (-았어요, -었어요)|Past Tense]] (-았어요 / -었어요)
+- [[20-Grammar/Verb Endings/Suggestions (-을까요, -읍시다)|Suggestions]] (-을까요? / -읍시다)
 
 ---
 
@@ -102,6 +105,11 @@ Intermediate and advanced structures for more complex meanings.
 | [[10-Lessons/2026-08-02 - Indirect Objects & Exclusivity\|2 Aug]] | 에게/한테 with direct objects, -만 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 장소 + 에, position nouns (위, 아래, 앞, 뒤, 옆, 사이) |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 에 vs. 에서 — existence/direction vs. action |
+| [[10-Lessons/2026-09-13 - Dates & Days of the Week\|13 Sep]] | Number systems for 분/월/일 vs. 시, dates, days of the week |
+| [[10-Lessons/2026-09-20 - Past Tense\|20 Sep]] | Past tense -았어요 / -었어요 |
+| [[10-Lessons/2026-09-27 - Time Particle 에\|27 Sep]] | Time particle 에; place particle recap |
+| [[10-Lessons/2026-10-18 - Suggestions -을까요 & -읍시다\|18 Oct]] | -을까요? (shall we) / -읍시다 (let's) |
+| [[10-Lessons/2026-10-25 - Listing with -고\|25 Oct]] | -고 (and) vs. 그리고 vs. 와/하고 |
 
 ---
 

@@ -19,6 +19,8 @@ Family members and professions.
 | 부모님 | parents | context |
 | 사촌 | cousin | 08-02 |
 | 조카 | nephew / niece | 08-02 |
+| 가족 | family | 09-20 |
+| 남편 | husband | 10-13 |
 
 ---
 
@@ -29,6 +31,7 @@ Family members and professions.
 | 남자 | male | 06-18 |
 | 여자 | female | 06-18 |
 | 사람 | person | 07-16 |
+| 도둑 | thief | 09-27 |
 
 ---
 

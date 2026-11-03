@@ -46,6 +46,8 @@ Locations, buildings, and public spaces.
 |--------|---------|--------|
 | 한국 | Korea | context |
 | 네덜란드 | the Netherlands | 06-18 |
+| 도시 | city | 09-27 |
+| 독일 | Germany | 09-27 |
 
 ---
 

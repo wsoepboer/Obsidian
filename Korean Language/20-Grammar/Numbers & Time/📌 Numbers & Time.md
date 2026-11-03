@@ -63,9 +63,16 @@ In a single time expression, you naturally **mix both systems** — this is stan
 |------|--------|--------|
 | March 5th | 삼월 오일 | Sino-Korean (both month & date) |
 | 2026년 8월 1일 | 이천이십육년, 팔월, 일일 | Sino-Korean (all) |
-| June 25th | 육월 이십오일 | Sino-Korean |
+| June 25th | 유월 이십오일 | Sino-Korean (6월 = 유월, not 육월) |
+| May 31st | 오월 삼십일일 | Sino-Korean |
 
 **Rule**: Always use **Sino-Korean for months and dates**.
+
+**Irregular months**: 6월 = **유월**, 10월 = **시월**.
+
+**Asking**: 생일이 **언제**예요? → 제 생일은 오월 삼십일일이에요. ([[10-Lessons/2026-09-13 - Dates & Days of the Week|13 Sep]])
+
+**Days of the week**: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. Days and dates take the [[20-Grammar/Particles/Time (에)|time particle 에]]: 월요일**에**, 3월 2일**에**.
 
 ---
 

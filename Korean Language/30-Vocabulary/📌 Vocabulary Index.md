@@ -1,6 +1,6 @@
 # Vocabulary Index
 
-~190+ words organized by category.
+~250+ words organized by category.
 
 ---
 
@@ -31,6 +31,13 @@
 | [[10-Lessons/2026-08-09 - Student Life & Study Vocabulary\|9 Aug]] | 21 | 기숙사, 서점, 읽다, 재미있다 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 12 | 앞, 옆, 위, 아래, 사이, 침대 |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 10 | 방, 거실, 은행, 일하다, 올해 |
+| [[10-Lessons/2026-09-03 - Places & Errands\|3 Sep]] | 12 | 왼쪽, 오른쪽, 우체국, 헬스장, 도시락 |
+| [[10-Lessons/2026-09-13 - Dates & Days of the Week\|13 Sep]] | 15 | 월, 일, 월요일–일요일, 주말, 오전 |
+| [[10-Lessons/2026-09-20 - Past Tense\|20 Sep]] | 10 | 빵, 가족, 처음, 가끔, 버스를 타다 |
+| [[10-Lessons/2026-09-27 - Time Particle 에\|27 Sep]] | 21 | 아마, 걸리다, 기다리다, 바쁘다, 어제 |
+| [[10-Lessons/2026-10-13 - Weddings, Travel & Busy Days\|13 Oct]] | 11 | 남편, 결혼식, 결혼하다, 카메라, 방학 |
+| [[10-Lessons/2026-10-18 - Suggestions -을까요 & -읍시다\|18 Oct]] | 20 | 매일, 다음주, 한가하다, 감기에 걸리다 |
+| [[10-Lessons/2026-10-25 - Listing with -고\|25 Oct]] | 9 | 마시다, 크다, 작다, 아늑하다, 사랑니 |
 
 ---
 
@@ -46,7 +53,7 @@
 
 **Position**: 위, 아래, 앞, 뒤, 옆, 사이
 
-**Time**: 오늘, 내일, 지금, 언제
+**Time**: 오늘, 내일, 어제, 지금, 언제, 주말, 요일
 
 ---
 

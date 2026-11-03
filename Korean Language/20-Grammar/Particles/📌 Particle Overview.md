@@ -17,6 +17,7 @@ Particles (조사) mark grammatical relationships in Korean. They attach to noun
 | **에게/한테** | After noun | To (person) | 엄마**에게** 전화해요 | [[10-Lessons/2026-07-19 - Numbers & Giving\|19 Jul]] |
 | **만** | After noun (replaces other particles) | Only/exclusivity | 동생**만** 학생이에요 | [[10-Lessons/2026-08-02 - Indirect Objects & Exclusivity\|2 Aug]] |
 | **에** | After place noun | At/to (place) — 있다/없다/가다 | 학교**에** 가요 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] |
+| **에** (time) | After time noun | At/on/in (time) — 주말, 월요일, 세 시 | 월요일**에** 가요 | [[10-Lessons/2026-09-27 - Time Particle 에\|27 Sep]] |
 | **에서** | After place noun | In/at (place) — action verbs | 집**에서** 먹어요 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] |
 
 ---
@@ -59,6 +60,7 @@ Only 은/는, 이/가, 을/를 and 과/와 flip on 받침.
 - [[20-Grammar/Particles/Exclusivity (만)|Exclusivity Particle]]
 - [[20-Grammar/Particles/Location (에)|Location Particle]] (에)
 - [[20-Grammar/Particles/Action Location (에서)|Action Location Particle]] (에서)
+- [[20-Grammar/Particles/Time (에)|Time Particle]] (에 after time nouns)
 
 ---
 

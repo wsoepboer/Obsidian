@@ -137,4 +137,4 @@ When placed **directly before a counter word**, numbers 1–4 and 20 change form
 
 ---
 
-**Related**: [[20-Grammar/Numbers & Time/Sino-Korean Numbers|Sino-Korean Numbers]], [[20-Grammar/Numbers & Time/📌 Counters|Counters]]
+**Related**: [[20-Grammar/Numbers & Time/Sino-Korean Numbers|Sino-Korean Numbers]], [[20-Grammar/Numbers & Time/📌 Counters (단위 명사)|Counters]]

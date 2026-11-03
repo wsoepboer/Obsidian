@@ -93,23 +93,92 @@ All lessons organized chronologically.
 
 ---
 
+## September 2026
+
+### [[10-Lessons/2026-09-03 - Places & Errands|3 Sep 2026]]
+**Topics**: No new grammar — vocabulary for the 에 / 에서 pattern (places, left/right)
+
+**Vocabulary**: 12 items (왼쪽, 오른쪽, 우체국, 헬스장, 공원, 도시락)
+
+---
+
+### [[10-Lessons/2026-09-13 - Dates & Days of the Week|13 Sep 2026]]
+**Topics**:
+- Sino-Korean for 분 / 월 / 일, Native Korean for 시 (한, 두, 세, 네)
+- Asking and giving dates: 생일이 언제예요?
+- Days of the week; 언제 vs. 어제
+
+**Vocabulary**: 15 items (date units, days, 주말/평일, 오전/오후)
+
+---
+
+### [[10-Lessons/2026-09-20 - Past Tense|20 Sep 2026]]
+**Topics**:
+- Past tense -았어요 / -었어요 (+ -았습니다 / -었습니다)
+- Irregulars in the past: 했어요, 갔어요, 더웠어요, 들었어요, 흐렸어요
+
+**Vocabulary**: 10 items (빵, 가족, 처음, 가끔, 버스를 타다)
+
+---
+
+### [[10-Lessons/2026-09-27 - Time Particle 에|27 Sep 2026]]
+**Topics**:
+- Time particle (시간) + 에 — 주말에, 월요일에, 3월 2일에
+- 오늘 / 어제 / 내일 / 언제 take no 에
+- Time 에 + place 에 / 에서 in one sentence
+
+**Vocabulary**: 21 items (adverbs, travel, daily routine)
+
+---
+
+## October 2026
+
+### [[10-Lessons/2026-10-13 - Weddings, Travel & Busy Days|13 Oct 2026]]
+**Topics**: No new grammar — vocabulary, past-tense practice
+
+**Vocabulary**: 11 items (남편, 결혼식, 결혼하다, 카메라, 방학)
+
+---
+
+### [[10-Lessons/2026-10-18 - Suggestions -을까요 & -읍시다|18 Oct 2026]]
+**Topics**:
+- -을까요? / -ㄹ까요? ("Shall we ~?")
+- -읍시다 / -ㅂ시다 ("Let's ~") — not toward elders/superiors
+
+**Vocabulary**: 20 items (week/time expressions, meals, having time, 감기에 걸리다)
+
+---
+
+### [[10-Lessons/2026-10-25 - Listing with -고|25 Oct 2026]]
+**Topics**:
+- Connective -고 ("and") between phrases; 이다 → 이고
+- 그리고 vs. -고; 와/과·하고 (nouns) vs. -고 (phrases)
+
+**Vocabulary**: 9 items + page extras (마시다, 크다, 작다, 아늑하다, 키가 크다)
+
+---
+
 ## Summary by Grammar Area
 
 | Topic | Lesson(s) |
 |-------|-----------|
-| [[20-Grammar/Particles/📌 Particle Overview\|Particles]] | 18 Jun, 25 Jun, 19 Jul, 2 Aug, 15 Aug, 30 Aug |
+| [[20-Grammar/Particles/📌 Particle Overview\|Particles]] | 18 Jun, 25 Jun, 19 Jul, 2 Aug, 15 Aug, 30 Aug, 27 Sep |
 | [[20-Grammar/Verb Endings/📌 Verb Endings Overview\|Verb endings]] | 18 Jun, 12 Jul |
+| [[20-Grammar/Verb Endings/Past Tense (-았어요, -었어요)\|Past tense]] | 20 Sep |
+| [[20-Grammar/Verb Endings/Suggestions (-을까요, -읍시다)\|Suggestions (-을까요 / -읍시다)]] | 18 Oct |
+| [[20-Grammar/Connective Endings/📌 Connective Endings\|Connective -고]] | 25 Oct |
 | [[20-Grammar/Special Verbs/📌 Special Verbs\|Special verbs]] | 18 Jun |
-| [[20-Grammar/Numbers & Time/📌 Numbers & Time\|Numbers & time]] | 19 Jul |
-| [[20-Grammar/Particles/Location (에)\|Place particles (에 / 에서)]] | 15 Aug, 30 Aug |
+| [[20-Grammar/Numbers & Time/📌 Numbers & Time\|Numbers & time]] | 19 Jul, 13 Sep |
+| [[20-Grammar/Particles/Location (에)\|Place particles (에 / 에서)]] | 15 Aug, 30 Aug, 3 Sep, 27 Sep |
+| [[20-Grammar/Particles/Time (에)\|Time particle 에]] | 27 Sep |
 
 ---
 
 ## Total Progress
 
-- **9 lessons** (18 Jun – 30 Aug 2026)
-- **~190+ vocabulary words**
-- **14 major grammar topics**
+- **16 lessons** (18 Jun – 25 Oct 2026)
+- **~250+ vocabulary words**
+- **17 major grammar topics**
 
 ---
 

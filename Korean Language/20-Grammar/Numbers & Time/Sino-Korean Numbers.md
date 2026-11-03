@@ -152,4 +152,4 @@ In daily speech, you often **mix both systems** — this is standard and expecte
 
 ---
 
-**Related**: [[20-Grammar/Numbers & Time/Native Korean Numbers|Native Korean Numbers]], [[20-Grammar/Numbers & Time/📌 Counters|Counters]]
+**Related**: [[20-Grammar/Numbers & Time/Native Korean Numbers|Native Korean Numbers]], [[20-Grammar/Numbers & Time/📌 Counters (단위 명사)|Counters]]

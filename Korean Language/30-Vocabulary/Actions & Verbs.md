@@ -11,7 +11,7 @@ Core action verbs for making sentences.
 | 가다 | go | 가요 | 06-18 |
 | 오다 | come | 와요 | 06-25 |
 | 먹다 | eat | 먹어요 | 06-18 |
-| 자다 | sleep | 자요 | 06-18 |
+| 자다 | sleep | 자요 | 06-18, 10-18 |
 | 듣다 | listen | 들어요 | 06-18 |
 
 ---
@@ -45,8 +45,9 @@ Core action verbs for making sentences.
 
 | Korean | English | -어요/-아요 | Lesson |
 |--------|---------|-----------|--------|
-| 쉬다 | relax; rest; take a rest | 쉬어요 | 08-02, 08-30 |
+| 쉬다 | relax; rest; take a rest | 쉬어요 | 08-02, 08-30, 10-18 |
 | 자취하다 | live on one's own | 자취해요 | 08-15 |
+| 한가하다 | be free (not busy) | 한가해요 | 10-18 |
 
 ---
 
@@ -57,7 +58,13 @@ Core action verbs for making sentences.
 | 공부하다 | study | 공부해요 | 07-12 |
 | 놀다 | play | 놀아요 | context |
 | 일하다 | work | 일해요 | 08-30 |
-| 사다 | buy | 사요 | 09-03 |
+| 사다 | buy | 사요 | 09-03, 09-20 |
+| 타다 | ride (버스를 타다) | 타요 | 09-20 |
+| 걸리다 | take (time); catch (a cold) | 걸려요 | 09-27, 10-18 |
+| 기다리다 | wait | 기다려요 | 09-27 |
+| 일어나다 | wake up / get up | 일어나요 | 09-27, 10-18 |
+| 결혼하다 | get married | 결혼해요 | 10-13 |
+| 마시다 | drink | 마셔요 | 10-25 |
 
 ---
 

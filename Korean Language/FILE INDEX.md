@@ -57,6 +57,13 @@ Korean Language/
 | **2026-08-09 - Student Life & Study Vocabulary.md** | Lesson 7: Vocabulary only — campus/study items, stationery, wellbeing expressions |
 | **2026-08-15 - Location Particle 에.md** | Lesson 8: 장소 + 에 (existence, position, destination), position nouns, room/object vocab |
 | **2026-08-30 - 에 vs 에서.md** | Lesson 9: 에 vs. 에서 — existence/direction vs. action location |
+| **2026-09-03 - Places & Errands.md** | Lesson 10: Vocabulary only — places, left/right, errands |
+| **2026-09-13 - Dates & Days of the Week.md** | Lesson 11: Number systems for time/dates, 언제, days of the week |
+| **2026-09-20 - Past Tense.md** | Lesson 12: Past tense -았어요 / -었어요, irregulars |
+| **2026-09-27 - Time Particle 에.md** | Lesson 13: Time particle 에, place particle recap |
+| **2026-10-13 - Weddings, Travel & Busy Days.md** | Lesson 14: Vocabulary only — weddings, travel, past-tense practice |
+| **2026-10-18 - Suggestions -을까요 & -읍시다.md** | Lesson 15: -을까요? (shall we) / -읍시다 (let's) |
+| **2026-10-25 - Listing with -고.md** | Lesson 16: Connective -고, 그리고 vs. -고 vs. 와/하고 |
 
 ---
 
@@ -82,6 +89,7 @@ Korean Language/
 | **Exclusivity (만).md** | 만 — "only, just, alone", placement, stacking, vs. 도 |
 | **Location (에).md** | 에 — existence/position (있다/없다), destination (가다), position nouns, time use |
 | **Action Location (에서).md** | 에서 — where an action happens, "from", full 에 vs. 에서 decision table |
+| **Time (에).md** | 에 after time nouns (주말에, 월요일에), words that take no 에 |
 
 ### Verb Endings/ — Conjugation Systems
 
@@ -90,6 +98,8 @@ Korean Language/
 | **📌 Verb Endings Overview.md** | Comparison of 4 speech levels & when to use |
 | **Formal Polite.md** | -습니다 / -습니까 (formal, official speech) |
 | **Informal Polite.md** | -어요/-아요 (conversational, everyday) |
+| **Past Tense (-았어요, -었어요).md** | Past tense, irregular past forms |
+| **Suggestions (-을까요, -읍시다).md** | -을까요? (shall we) / -읍시다 (let's) |
 
 ### Special Verbs/ — Special Patterns
 
@@ -146,7 +156,7 @@ Korean Language/
 
 ---
 
-## 30-Vocabulary/ — ~190+ Words Organized by Category
+## 30-Vocabulary/ — ~250+ Words Organized by Category
 
 | File | Content |
 |------|---------|
@@ -223,10 +233,10 @@ dv.paragraph(`**Total markdown files:** ${files.length}`);
 - **Quick reference**: Use [[00-Home/Quick Reference]]
 
 **By proficiency**:
-- **Beginner**: Lessons 1–9 + Basic grammar (particles, verbs, numbers, place particles)
+- **Beginner**: Lessons 1–16 + Basic grammar (particles, verbs, numbers, place particles)
 - **Intermediate**: Advanced patterns + all vocabulary
 - **Advanced**: Special verbs, reported speech, passive/causative
 
 ---
 
-**Last updated**: 2026-08-30 | **Vault status**: Complete & comprehensive
+**Last updated**: 2026-10-30 | **Vault status**: Complete & comprehensive

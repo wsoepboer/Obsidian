@@ -81,7 +81,7 @@ Quick reference for notations used in these notes.
 
 ## Related Cross-References
 
-Format: [[Folder/File Name|Display Text]]
+Format: `[[Folder/File Name|Display Text]]`
 
 Example: [[20-Grammar/Particles/Topic & Subject (은는 이가)|Topic & Subject Particles]]
 
