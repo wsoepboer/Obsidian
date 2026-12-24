@@ -13,7 +13,7 @@ Course home for **French Language and Intercultural Management 3**. [[French Lan
 > Indexed from the Brightspace learning environment *French Language and Intercultural Management 3 (2627 S1)* (org unit `197520`): every module text, the two rubrics, the CV deck, the three ICM decks, the IRC coaching form, the Plan of Approach reference and template, and the literature page. **5 EC · 140 hours · year 2, semester 1 · responsible teacher Anja van Poortvliet.**
 
 > [!danger] Do now
-> - **Enrol for the oral exam:** *Toets French language 3 oral exam 2026-2027* (fixed date, not yet published).
+> - **Enrol for the oral exam:** *Toets French language 3 oral exam 2026-2027* (week 50, 7–13 Dec).
 > - **IRC coaching conversation, weeks 41/43.** Bring your IRC report, your Workshop 1 Action Plan and your questions → [[ICM 3 - Coaching Conversation]]
 > - **COIL on Tuesday 17 November.** Prepare the questions beforehand → [[COIL Brief and Questions]]
 
@@ -104,14 +104,18 @@ Atomic notes. Filter the graph on `tag:#course/french-intercultural-3`.
 - [[COIL Brief and Questions]]: instructions and all questions, with answer space
 - [[Oral Exam Prep]]: the 15 interview questions, with space for your answers
 - [[IRC Plan of Approach Guide]]: all 5 sections, proof, journal questions
+- [[French 3 - Catch-up Plan]]: status, deadlines and weekly plan as of 6 October
 - [[French 3 Literature and Sources]]: *Objectif express 1*, apps, grammar videos, TV5, offer sites
 - [[French Grammar Reference]] · [[French Business Phrases]] · [[French and Intercultural Management Glossary]]
+
+### Second write-ups (6 October)
+Shorter notes on the same material, kept for reference: [[FLIM 3 Portfolio Brief]] · [[Entretien d'embauche - Oral Exam Prep]] · [[Intercultural Readiness Check (IRC)]] · [[FLIM 3 Literature & Sources]]
 
 ### Files
 [[Portfolio French and intercultural management 3 (year 2).xlsx]] · [[Rubric_template French 3 oral semester 1 year 2.xlsx]] · [[pp Comment_faire_un_CV_en_francais_IB2.pptx]] · [[ICM_Year2_IRC_Kickoff.pptx]] · [[ICM_Year2_Workshop1.pptx]] · [[ICM_Year2_Workshop2.pptx]] · [[IRC_Student_Form_Coach_Session.docx]] · [[Plan_of_Approach_Reference.docx]] · [[Plan_of_Approach_Template.docx]] · [[Literature and other sources.html]]
 
 > [!warning] Gaps in the sources
-> - **No deadlines or dates**: no portfolio deadline, oral-exam date or Plan of Approach final deadline, and no dates for French workshops except **17 November**. ICM sessions have week numbers only.
+> - **Dates live elsewhere**: the portfolio (6 Dec) and oral (week 50) dates come from the TOETS courses, see [[French Language and Intercultural Management 3 - Course Info#Deadlines|Deadlines]]. Ignore the dates in this course's own assignment folders: they are last year's. French workshops have no dates except **17 November**. ICM sessions have week numbers only.
 > - **Third assessment** is counted on Brightspace but not described.
 > - **Portfolio rubric lists a Tâche 6 (MOOC *Vivre en France* A2)** that Brightspace does not set, and carries last year's code.
 > - **No weights** in either rubric. The portfolio is pure Pass/Fail; the oral is one holistic criterion (weight 1) with no Excellent descriptor.
@@ -126,7 +130,7 @@ Atomic notes. Filter the graph on `tag:#course/french-intercultural-3`.
 ## Open threads
 - [ ] Enrol for the oral exam
 - [ ] Coaching conversation (weeks 41/43): fill in [[ICM 3 - Coaching Conversation#The student form, *"First session — my notes"*|the form]] beforehand
-- [ ] Ask about Tâche 6 (MOOC), the deadlines, and which CV template is judged
+- [ ] Ask about Tâche 6 (MOOC), the resit dates, and which CV template is judged
 - [ ] Get French-student feedback on the CV and both letters
 - [ ] Record the 5 phone calls
 - [ ] COIL on 17 Nov: recording, screenshot, résumé, réflexion

@@ -59,6 +59,6 @@ See: [[30-Vocabulary/Food & Animals]], [[30-Vocabulary/Polite Phrases]], [[30-Vo
 
 ---
 
-**Previous lesson**: [[10-Lessons/2026-10-25 - Size & Description]]
+**Previous lesson**: [[10-Lessons/2026-10-25 - Listing with -고]]
 **Next lesson**: [[10-Lessons/2026-11-19 - Must & Have Been To]]
 **All lessons**: [[10-Lessons/📌 Lessons by Date]]

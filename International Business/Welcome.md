@@ -52,9 +52,9 @@ Brand identity and positioning, self-knowledge and values, the Golden Circle and
 → **[[00 Operations Management MOC|Open the course]]**
 The operations function, performance objectives, process and layout design, capacity and inventory planning, lean and Six Sigma, quality management.
 
-### 🇫🇷 French Language and Intercultural Management 3  ·  *scaffold — material pending*
-→ **[[00 French Language and Intercultural Management 3 MOC|Open the course]]**
-Business French — grammar, correspondence, presenting and negotiating — alongside intercultural management: cultural frameworks, cross-cultural communication, working across borders.
+### 🇫🇷 French Language and Intercultural Management 3  ·  *active — indexed from Brightspace*
+→ **[[00 French Language and Intercultural Management 3 MOC|Open the course]]** · [[French Language and Intercultural Management 3 - Course Info|Course Info]]
+Preparing a francophone internship application in French (CV, cover letters, CV video, phone calls, Coil, job interview) with *Objectif Express 1*, alongside ICM Year 2: the Intercultural Readiness Check and a Plan of Approach for the internship.
 
 ### 🤝 Global Sales and Accountmanagement  ·  *active — indexed from Brightspace (assessment only)*
 Brightspace publishes **no lecture material** for this unit, so the notes are built from the assessment matrix and the Altrex assignment — which between them specify the report in detail. **5 EC.**
@@ -130,7 +130,7 @@ Built on the standard **Obsidian-for-students** method: a map of content, chapte
 - **Family Business & Research:** [[Family Business & Research - Course Info]] · [[00 Family Business and Research MOC|course MOC]] · [[Research Pathways]] · [[Assessment and Deliverables]] · [[AI Policy]] · [[Family Business and Research Glossary]] · [[Research Methods Cheat-Sheet]]
 - **Personal Branding:** [[Personal Branding - Course Info]] · [[00 Personal Branding MOC|course MOC]] · [[Personal Branding Glossary]] · [[Personal Branding Literature & Sources]]
 - **Operations Management:** [[00 Operations Management MOC]] · [[Operations Management Glossary]] · [[Operations Formulas Cheat-Sheet]]
-- **French & Intercultural Management 3:** [[00 French Language and Intercultural Management 3 MOC]] · [[French and Intercultural Management Glossary]] · [[French Grammar Reference]] · [[French Business Phrases]]
+- **French & Intercultural Management 3:** [[French Language and Intercultural Management 3 - Course Info]] · [[00 French Language and Intercultural Management 3 MOC]] · [[French and Intercultural Management Glossary]] · [[French Grammar Reference]] · [[French Business Phrases]]
 - **Global Sales and Accountmanagement:** [[00 Global Sales and Accountmanagement MOC]] · [[Global Sales and Accountmanagement Glossary]] · [[Sales Frameworks Index]]
 
 ---

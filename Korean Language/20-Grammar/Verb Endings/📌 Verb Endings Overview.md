@@ -32,6 +32,14 @@ Verb endings (어미) show **politeness level** and whether you're **asking or s
   - Friendly, conversational tone
   - Most common in everyday speech
 
+- [[20-Grammar/Verb Endings/Past Tense (-았어요, -었어요)|Past Tense]] (-았어요 / -었어요)
+  - Same vowel harmony as -아요/-어요, + ㅆ
+  - 먹었어요, 갔어요, 했어요
+
+- [[20-Grammar/Verb Endings/Suggestions (-을까요, -읍시다)|Suggestions]] (-을까요? / -읍시다)
+  - "Shall we ~?" / "Let's ~"
+  - 먹을까요? → 먹읍시다
+
 ---
 
 ## When to Use Each

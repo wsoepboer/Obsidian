@@ -40,7 +40,7 @@ Words that describe qualities, states, and feelings.
 | 넓다 | wide / spacious | 넓어요 | 07-16, 10-25 |
 | 크다 | big | 커요 | 10-25, 12-07, 12-09 |
 | 작다 | small | 작아요 | 10-25, 12-09 |
-| 키가 크다 | tall | 키가 커요 | 10-25 |
+| 키가 크다 | tall (키 = height) | 키가 커요 | 10-25 |
 | 키 | height | — | 10-25 |
 | 멀다 | far | 멀어요 | 11-15 |
 | 높다 | high | 높아요 | 12-07 |
@@ -88,6 +88,9 @@ Words that describe qualities, states, and feelings.
 | Korean | English | Lesson |
 |--------|---------|--------|
 | 검은색 | black | 10-25 |
+| 하얀색 | white | 10-25 |
+
+Colours are nouns, so they take 이다: 제 노트북은 검은색**이에요**.
 
 ---
 

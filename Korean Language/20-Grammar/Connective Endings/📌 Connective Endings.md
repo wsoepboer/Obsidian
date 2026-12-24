@@ -14,9 +14,15 @@ Combines two actions or states without implying cause-effect.
 - 날씨가 맑**고** 따뜻해요. (The weather is clear and warm.)
 - 책을 읽**고** 숙제를 해요. (I read a book and do homework.)
 - 건물은 정말 높**고** 좁아요. (The buildings are really tall and narrow.) — [[10-Lessons/2026-12-07 - Travel Plans & Wanting To|7 Dec]]
-- 우리 학교는 크**고** 좋아요. (Our school is big and good.) — [[10-Lessons/2026-10-25 - Size & Description|25 Oct]]
+- 우리 학교는 크**고** 좋아요. (Our school is big and good.) — [[10-Lessons/2026-10-25 - Listing with -고|25 Oct]]
 
 **Note**: -고 implies sequence (one after the other) but NOT necessarily that one causes the other.
+
+**From class ([[10-Lessons/2026-10-25 - Listing with -고|25 Oct]])**:
+- Two sentences with **그리고** → one sentence with **-고**: 요거트를 먹어요. 그리고 커피를 마셔요. → 요거트를 먹**고** 커피를 마셔요.
+- **와/과, 하고** join *nouns* (noun and noun, with noun); **-고** joins *phrases*.
+- Nouns use **이고**: 제 노트북은 검은색**이고** 핸드폰은 하얀색이에요.
+- Always the dictionary stem: 크**고** ✓, not 커고. Tense goes on the last verb only.
 
 ---
 

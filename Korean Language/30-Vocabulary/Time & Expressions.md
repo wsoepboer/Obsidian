@@ -14,24 +14,17 @@ Time words, frequency adverbs, and connecting words.
 | 언제 | when | 09-13, 09-27, 10-18 |
 | 이번 | this time | 08-09 |
 | 올해 | this year | 08-30 |
-| 월 | month | 09-13 |
-| 일 | date | 09-13 |
-| 요일 | day | 09-13 |
-| 주말 | weekend | 09-13, 10-18, 12-21 |
-| 평일 | weekday | 09-13 |
-| 오전 | before noon | 09-13, 12-07 |
-| 오후 | after noon | 09-13 |
-| 점심 | lunch / lunch time | 09-27, 10-18 |
 | 어제 | yesterday | 09-27, 10-13, 10-18 |
-| 아침 | breakfast / morning | 10-18 |
-| 저녁 | dinner / evening | 10-18 |
+| 점심 | lunch / lunch time | 09-27, 10-18 |
 | 이번주 | this week | 10-18 |
 | 다음주 | next week | 10-18 |
 | 저번주 | last week | 10-18 |
+| 아침 | morning / breakfast | 10-18 |
+| 저녁 | evening / dinner | 10-18 |
+| 시간 | time; hour(s) (duration) | 10-18, 12-15 |
 | 내년 | Next year | 11-19, 12-07, 12-09 |
 | 다음 | next time | 12-07, 12-09 |
 | 이제 | now (from now on) | 12-13 |
-| 시간 | time; hour(s) (duration) | 10-18, 12-15 |
 | 최근에 | recently | 12-15, 12-21 |
 | 요즘 | nowadays, these days | 12-15 |
 
@@ -44,6 +37,9 @@ Time words, frequency adverbs, and connecting words.
 | 계절 | season | 07-16 |
 | 자주 | often | 06-18 |
 | 가끔 | sometimes | 09-20 |
+| 처음 | for the first time | 09-20, 09-27 |
+| 오래 | for a long time | 09-27 |
+| 늦게 | late | 09-27, 11-15 |
 | 매일 | every day | 10-18, 12-09 |
 | 일주일 동안 | during one week | 11-19 |
 
@@ -89,9 +85,9 @@ Time words, frequency adverbs, and connecting words.
 | 영화 | movie | 09-03 |
 | 질문 | question | 06-18 |
 | 전화 | call | 07-16 |
+| 편지 | letter | 07-19, 09-20, 10-18 |
 | 선물 | gift | 07-19 |
 | 카드 | card | 07-19 |
-| 편지 | letter | 07-19, 09-20, 10-18 |
 | 문자 | message | 07-19 |
 | 카메라 | camera | 10-13 |
 | 돈 | money | 12-21 |
@@ -116,12 +112,9 @@ Time words, frequency adverbs, and connecting words.
 | 정말 | really | 08-09 |
 | 별로 | not that much | 08-09 |
 | 또 | again | 08-09 |
-| 처음 | for the first time | 09-20, 09-27 |
 | 조금 | a little bit | 09-20, 09-27, 12-09, 12-21 |
 | 아마 | probably | 09-27, 12-07, 12-09 |
 | 많이 | a lot | 09-27 |
-| 늦게 | late | 09-27, 11-15 |
-| 오래 | for a long time | 09-27 |
 | 더 | more | 12-07, 12-09 |
 | 잘 | well | 12-13 |
 | 아직 | not yet | 12-13 |
@@ -138,6 +131,8 @@ Time words, frequency adverbs, and connecting words.
 | 생활 | life | 08-09 |
 | 업계 | industry; the trade | 08-30 |
 | 팀플 | team project | 09-20 |
+| 시간이 있다 / 없다 | have time / don't have time | 10-18 |
+| 감기에 걸리다 | catch a cold | 10-18 |
 | 사랑니 | wisdom teeth | 10-25 |
 | 시험 | exam (시험이 없어요) | 12-15 |
 | 숙제 | homework | 12-21 |
@@ -146,28 +141,35 @@ Time words, frequency adverbs, and connecting words.
 
 ---
 
+## Dates & Days of the Week
+
+| Korean | English | Lesson |
+|--------|---------|--------|
+| 월 | month (삼월 = March) | 09-13 |
+| 일 | date / day of the month (오일 = 5th) | 09-13 |
+| 요일 | day of the week | 09-13 |
+| 월요일 | Monday | 09-13 |
+| 화요일 | Tuesday | 09-13 |
+| 수요일 | Wednesday | 09-13 |
+| 목요일 | Thursday | 09-13 |
+| 금요일 | Friday | 09-13 |
+| 토요일 | Saturday | 09-13 |
+| 일요일 | Sunday | 09-13 |
+| 주말 | weekend | 09-13, 10-18, 12-21 |
+| 평일 | weekday | 09-13 |
+| 오전 | a.m. / before noon | 09-13, 12-07 |
+| 오후 | p.m. / after noon | 09-13 |
+
+---
+
 ## ⚠️ These time words take no 에
 
-오늘, 내일, 어제, 지금, 올해 stand **bare** — no particle:
+오늘, 내일, 어제, 지금, 올해, 매일, 언제 stand **bare** — no particle:
 
 - ✓ 저는 **내일** 학교에 가요. / ❌ 내일**에** 학교에 가요.
 - ✓ 저는 **올해** 베트남에 가요.
 
-But clock times, days and months **do** take 에: 세 시**에**, 일요일**에**, 6월**에**. See [[20-Grammar/Particles/Location (에)|Particle 에]].
-
----
-
-## Days of the Week
-
-| Korean | English | Lesson |
-|--------|---------|--------|
-| 월요일 | monday | 09-13 |
-| 화요일 | tuesday | 09-13 |
-| 수요일 | wednesday | 09-13 |
-| 목요일 | thursday | 09-13 |
-| 금요일 | friday | 09-13 |
-| 토요일 | saturday | 09-13 |
-| 일요일 | sunday | 09-13 |
+But clock times, days and months **do** take 에: 세 시**에**, 일요일**에**, 6월**에**. See [[20-Grammar/Particles/Time (에)|Time particle 에]].
 
 ---
 

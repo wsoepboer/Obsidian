@@ -9,8 +9,8 @@ Weather conditions, seasons, and related vocabulary.
 | Korean | English | Lesson |
 |--------|---------|--------|
 | 날씨 | weather | 06-25 |
-| 맑다 | clear | 06-25 |
-| 흐리다 | cloudy | 06-25 |
+| 맑다 | clear | 06-25, 10-13 |
+| 흐리다 | cloudy | 06-25, 10-13 |
 | 비 | rain | 06-25 |
 | 눈 | snow | 06-25 |
 | 덥다 | hot | 06-25 |

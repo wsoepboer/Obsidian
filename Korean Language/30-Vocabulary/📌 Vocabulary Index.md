@@ -31,13 +31,13 @@
 | [[10-Lessons/2026-08-09 - Student Life & Study Vocabulary\|9 Aug]] | 21 | 기숙사, 서점, 읽다, 재미있다 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 12 | 앞, 옆, 위, 아래, 사이, 침대 |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 10 | 방, 거실, 은행, 일하다, 올해 |
-| [[10-Lessons/2026-09-03 - Places & Errands\|3 Sep]] | 12 | 왼쪽, 오른쪽, 헬스장, 우산, 사다 |
-| [[10-Lessons/2026-09-13 - Days, Months & Weekdays\|13 Sep]] | 15 | 요일, 주말, 평일, 오전, 오후 |
-| [[10-Lessons/2026-09-20 - Family & Frequency\|20 Sep]] | 10 | 가족, 빵, 팀플, 가끔 |
-| [[10-Lessons/2026-09-27 - Travel & Daily Routine\|27 Sep]] | 21 | 기차, 걸리다, 일어나다, 바쁘다 |
-| [[10-Lessons/2026-10-13 - Weddings & Vacation\|13 Oct]] | 11 | 남편, 결혼식, 결혼하다, 방학 |
-| [[10-Lessons/2026-10-18 - Free Time & Daily Schedule\|18 Oct]] | 20 | 시간이 있다, 한가하다, 매일, 다음주 |
-| [[10-Lessons/2026-10-25 - Size & Description\|25 Oct]] | 9 | 마시다, 크다, 작다, 아늑하다 |
+| [[10-Lessons/2026-09-03 - Places & Errands\|3 Sep]] | 12 | 왼쪽, 오른쪽, 우체국, 헬스장, 도시락 |
+| [[10-Lessons/2026-09-13 - Dates & Days of the Week\|13 Sep]] | 15 | 월, 일, 월요일–일요일, 주말, 오전 |
+| [[10-Lessons/2026-09-20 - Past Tense\|20 Sep]] | 10 | 빵, 가족, 처음, 가끔, 버스를 타다 |
+| [[10-Lessons/2026-09-27 - Time Particle 에\|27 Sep]] | 21 | 아마, 걸리다, 기다리다, 바쁘다, 어제 |
+| [[10-Lessons/2026-10-13 - Weddings, Travel & Busy Days\|13 Oct]] | 11 | 남편, 결혼식, 결혼하다, 카메라, 방학 |
+| [[10-Lessons/2026-10-18 - Suggestions -을까요 & -읍시다\|18 Oct]] | 20 | 매일, 다음주, 한가하다, 감기에 걸리다 |
+| [[10-Lessons/2026-10-25 - Listing with -고\|25 Oct]] | 9 | 마시다, 크다, 작다, 아늑하다, 사랑니 |
 | [[10-Lessons/2026-11-15 - Drinks & Catching Up\|15 Nov]] | 14 | 잔, 병, 술, 숙취, 주세요 |
 | [[10-Lessons/2026-11-19 - Must & Have Been To\|19 Nov]] | 12 | 롱디, 가 보다, 내년, 제 생각에는 |
 | [[10-Lessons/2026-12-07 - Travel Plans & Wanting To\|7 Dec]] | 25 | 건물, 높다, 좁다, 여행하다, 졸업하다 |
@@ -60,7 +60,7 @@
 
 **Position**: 위, 아래, 앞, 뒤, 옆, 사이
 
-**Time**: 오늘, 내일, 지금, 언제
+**Time**: 오늘, 내일, 어제, 지금, 언제, 주말, 요일
 
 ---
 

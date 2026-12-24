@@ -54,6 +54,7 @@
 | 밥 | rice | context |
 | 야식 | midnight snack | 09-03 |
 | 도시락 | packed lunch | 09-03 |
+| 우유 | milk | 10-25 |
 | 배달 음식 | delivery food | 12-09 |
 | 소금 | salt | 12-09, 12-15 |
 | 설탕 | sugar | 12-09 |

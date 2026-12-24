@@ -18,6 +18,7 @@ Core to Korean sentence structure. Used to mark grammatical relationships.
 - [[20-Grammar/Particles/Exclusivity (만)|Exclusivity]] (만)
 - [[20-Grammar/Particles/Location (에)|Location]] (에) — existence, position, destination
 - [[20-Grammar/Particles/Action Location (에서)|Action Location]] (에서) — where an action happens, "from"
+- [[20-Grammar/Particles/Time (에)|Time]] (에) — when something happens: 주말에, 월요일에
 
 ---
 
@@ -28,6 +29,8 @@ How to conjugate verbs and adjectives for different politeness levels.
 - [[20-Grammar/Verb Endings/📌 Verb Endings Overview|Verb Endings Overview]] – Quick reference
 - [[20-Grammar/Verb Endings/Formal Polite|Formal Polite]] (-습니다 / -습니까)
 - [[20-Grammar/Verb Endings/Informal Polite|Informal Polite]] (-어요 / -아요)
+- [[20-Grammar/Verb Endings/Past Tense (-았어요, -었어요)|Past Tense]] (-았어요 / -었어요)
+- [[20-Grammar/Verb Endings/Suggestions (-을까요, -읍시다)|Suggestions]] (-을까요? / -읍시다)
 
 ---
 
@@ -102,10 +105,11 @@ Intermediate and advanced structures for more complex meanings.
 | [[10-Lessons/2026-08-02 - Indirect Objects & Exclusivity\|2 Aug]] | 에게/한테 with direct objects, -만 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 장소 + 에, position nouns (위, 아래, 앞, 뒤, 옆, 사이) |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 에 vs. 에서 — existence/direction vs. action |
-| [[10-Lessons/2026-09-13 - Days, Months & Weekdays\|13 Sep]] | Days, months and dates take 에 |
-| [[10-Lessons/2026-09-27 - Travel & Daily Routine\|27 Sep]] | 걸리다 (it takes time), 왜냐하면 |
-| [[10-Lessons/2026-10-18 - Free Time & Daily Schedule\|18 Oct]] | -을까요 (shall we), -읍시다 (let's), 시간이 있다/없다, meal words as times of day |
-| [[10-Lessons/2026-10-25 - Size & Description\|25 Oct]] | -고 (and), ㅡ drop (크다 → 커요), 키가 크다 |
+| [[10-Lessons/2026-09-13 - Dates & Days of the Week\|13 Sep]] | Number systems for 분/월/일 vs. 시, dates, days of the week |
+| [[10-Lessons/2026-09-20 - Past Tense\|20 Sep]] | Past tense -았어요 / -었어요 |
+| [[10-Lessons/2026-09-27 - Time Particle 에\|27 Sep]] | Time particle 에; place particle recap; 걸리다 (it takes time), 왜냐하면 |
+| [[10-Lessons/2026-10-18 - Suggestions -을까요 & -읍시다\|18 Oct]] | -을까요? (shall we) / -읍시다 (let's); 시간이 있다/없다; meal words as times of day |
+| [[10-Lessons/2026-10-25 - Listing with -고\|25 Oct]] | -고 (and) vs. 그리고 vs. 와/하고; ㅡ drop (크다 → 커요); 키가 크다 |
 | [[10-Lessons/2026-11-15 - Drinks & Catching Up\|15 Nov]] | Counters 잔 / 병, 주세요 |
 | [[10-Lessons/2026-11-19 - Must & Have Been To\|19 Nov]] | -아/어야 돼요 (must), -아/어 보다 (have been to) |
 | [[10-Lessons/2026-12-07 - Travel Plans & Wanting To\|7 Dec]] | -고 싶어요 (want to), -고 review, past tense with times |
