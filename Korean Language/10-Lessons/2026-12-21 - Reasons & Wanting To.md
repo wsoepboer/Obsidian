@@ -95,4 +95,5 @@ See: [[30-Vocabulary/Food & Animals]], [[30-Vocabulary/Actions & Verbs]], [[30-V
 ---
 
 **Previous**: [[10-Lessons/2026-12-15 - Food, Family & Routine]]
+**Next**: [[10-Lessons/2026-12-23 - Everyday Things & Time Words]]
 **All lessons**: [[10-Lessons/📌 Lessons by Date]]

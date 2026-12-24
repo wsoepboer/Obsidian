@@ -37,9 +37,9 @@ Core action verbs for making sentences.
 |--------|---------|-----------|--------|
 | 보다 | watch / see | 봐요 | 07-16, 09-03 |
 | 주다 | give | 줘요 | 07-19 |
-| 보내다 | send | 보내요 | 07-19 |
+| 보내다 | send | 보내요 | 07-19, 12-23 |
 | 쓰다 | use; write; bitter | 써요 | 07-19, 12-09 |
-| 만나다 | meet | 만나요 | 12-07, 12-09 |
+| 만나다 | meet | 만나요 | 12-07, 12-09, 12-23 |
 | 받다 | receive | 받아요 | 08-02 |
 | 읽다 | read | 읽어요 | 08-09 |
 | 도와주다 | help | 도와줘요 | 08-09 |
@@ -53,7 +53,7 @@ Core action verbs for making sentences.
 |--------|---------|-----------|--------|
 | 쉬다 | relax; rest; take a rest | 쉬어요 | 08-02, 08-30, 10-18, 12-07, 12-09 |
 | 자취하다 | live on one's own | 자취해요 | 08-15 |
-| 한가하다 | be free (not busy) | 한가해요 | 10-18 |
+| 한가하다 | be free (not busy) | 한가해요 | 10-18, 12-23 |
 
 ---
 
@@ -63,7 +63,7 @@ Core action verbs for making sentences.
 |--------|---------|-----------|--------|
 | 공부하다 | study | 공부해요 | 07-12 |
 | 놀다 | play | 놀아요 | context |
-| 일하다 | work | 일해요 | 08-30 |
+| 일하다 | work | 일해요 | 08-30, 12-23 |
 | 사다 | buy | 사요 | 09-03, 09-20 |
 | 타다 | ride (버스를 타다) | 타요 | 09-20 |
 | 버스를 타다 | ride the bus | 버스를 타요 | 09-20 |
@@ -73,6 +73,8 @@ Core action verbs for making sentences.
 | 시키다 | order (food) | 시켜요 | 12-15 |
 | 고치다 | fix | 고쳐요 | 12-21 |
 | 다 하다 | finish ("all do") | 다 해요 | 12-21 |
+| 찾다 | find | 찾아요 | 12-23 |
+| 망치다 | mess up | 망쳐요 | 12-23 |
 
 ---
 
@@ -108,6 +110,8 @@ Core action verbs for making sentences.
 | 가 보다 | been to | 가 봐요 / 가 봤어요 | 11-19 |
 | 포기하다 | give up | 포기해요 | 12-07 |
 | 졸업하다 | graduate | 졸업해요 | 12-07, 12-09, 12-15 |
+| 가장 좋아하다 | favourite ("like the most") | 가장 좋아해요 | 12-23 |
+| 입양되다 | be adopted | 입양돼요 | 12-23 |
 
 ---
 

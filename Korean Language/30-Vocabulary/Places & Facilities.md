@@ -24,6 +24,8 @@ Locations, buildings, and public spaces.
 | 카페 | café | 12-13 |
 | 영화관 | movie theater | 12-15 |
 | 맛집 | good restaurant | 12-21 |
+| 박물관 | museum | 12-23 |
+| 기관 | agency | 12-23 |
 
 ---
 

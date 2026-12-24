@@ -42,6 +42,10 @@ Time words, frequency adverbs, and connecting words.
 | 늦게 | late | 09-27, 11-15 |
 | 매일 | every day | 10-18, 12-09 |
 | 일주일 동안 | during one week | 11-19 |
+| 방금 | just now (+ past tense) | 12-23 |
+| 일찍 | early | 12-23 |
+| 반 | half | 12-23 |
+| 평범한 날 | ordinary day | 12-23 |
 
 ---
 
@@ -50,11 +54,11 @@ Time words, frequency adverbs, and connecting words.
 | Korean | English | Lesson |
 |--------|---------|--------|
 | 그리고 | and | 07-16 |
-| 왜냐하면 | because | 06-25, 09-20, 09-27 |
+| 왜냐하면 | because | 06-25, 09-20, 09-27, 12-23 |
 | 또한 | also | 09-27 |
-| 제 생각에는 | I think | 11-19 |
+| 제 생각에는 | I think | 11-19, 12-23 |
 | 그 다음에 | and then | 12-07, 12-15 |
-| 만약 | if | 12-21 |
+| 만약 | if | 12-21, 12-23 |
 
 ---
 
@@ -92,7 +96,12 @@ Time words, frequency adverbs, and connecting words.
 | 카메라 | camera | 10-13 |
 | 돈 | money | 12-21 |
 | 표 | ticket | 12-21 |
-| 치약 | toothpaste | 12-21 |
+| 치약 | toothpaste | 12-21, 12-23 |
+| 칫솔 | toothbrush (솔 = brush) | 12-23 |
+| 비누 | soap | 12-23 |
+| 자전거 | bicycle | 12-23 |
+| 문서 | document | 12-23 |
+| 소나무 | pine tree | 12-23 |
 
 ---
 
@@ -113,13 +122,15 @@ Time words, frequency adverbs, and connecting words.
 | 별로 | not that much | 08-09 |
 | 또 | again | 08-09 |
 | 조금 | a little bit | 09-20, 09-27, 12-09, 12-21 |
-| 아마 | probably | 09-27, 12-07, 12-09 |
-| 많이 | a lot | 09-27 |
+| 아마 | probably | 09-27, 12-07, 12-09, 12-23 |
+| 많이 | a lot | 09-27, 12-23 |
 | 더 | more | 12-07, 12-09 |
 | 잘 | well | 12-13 |
-| 아직 | not yet | 12-13 |
+| 아직 | not yet | 12-13, 12-23 |
 | 진짜 | really | 12-13 |
 | 혼자 | alone | 12-15 |
+| 혹시 | perhaps; just in case | 12-23 |
+| 다 | all | 12-23 |
 
 ---
 
@@ -138,6 +149,7 @@ Time words, frequency adverbs, and connecting words.
 | 숙제 | homework | 12-21 |
 | 약속 | appointment | 12-21 |
 | 유행 | trend | 12-21 |
+| 수업 | lesson | 12-23 |
 
 ---
 

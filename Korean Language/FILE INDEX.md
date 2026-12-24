@@ -71,6 +71,7 @@ Korean Language/
 | **2026-12-13 - Practice Session (voice).md** | Practice session (voice): conversation, goodbyes, tenses, counters |
 | **2026-12-15 - Food, Family & Routine.md** | Lesson 21: Food, family, daily routine vocabulary |
 | **2026-12-21 - Reasons & Wanting To.md** | Lesson 22: -아서/-어서, -고 싶어요 review |
+| **2026-12-23 - Everyday Things & Time Words.md** | Lesson 23: Vocabulary — everyday things, time words, 방금 |
 
 ---
 
@@ -240,10 +241,10 @@ dv.paragraph(`**Total markdown files:** ${files.length}`);
 - **Quick reference**: Use [[00-Home/Quick Reference]]
 
 **By proficiency**:
-- **Beginner**: Lessons 1–22 + Basic grammar (particles, verbs, numbers, place particles)
+- **Beginner**: Lessons 1–23 + Basic grammar (particles, verbs, numbers, place particles)
 - **Intermediate**: Advanced patterns + all vocabulary
 - **Advanced**: Special verbs, reported speech, passive/causative
 
 ---
 
-**Last updated**: 2026-12-21 | **Vault status**: Complete & comprehensive
+**Last updated**: 2026-12-24 | **Vault status**: Complete & comprehensive

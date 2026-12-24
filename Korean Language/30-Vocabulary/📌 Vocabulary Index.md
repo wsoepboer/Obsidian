@@ -1,6 +1,6 @@
 # Vocabulary Index
 
-~360+ words organized by category.
+~380+ words organized by category.
 
 ---
 
@@ -45,6 +45,7 @@
 | [[10-Lessons/2026-12-13 - Practice Session (voice)\|13 Dec (practice)]] | 20 | 과일, 시장, 걷다, 배우다, 안녕히 가십시오 |
 | [[10-Lessons/2026-12-15 - Food, Family & Routine\|15 Dec]] | 29 | 식감, 할머니, 시키다, 지루하다, 요즘 |
 | [[10-Lessons/2026-12-21 - Reasons & Wanting To\|21 Dec]] | 22 | 만약, 숙제, 약속, 맛집, 고치다 |
+| [[10-Lessons/2026-12-23 - Everyday Things & Time Words\|23 Dec]] | 37 | 방금, 찾다, 박물관, 자전거, 일찍 |
 
 ---
 

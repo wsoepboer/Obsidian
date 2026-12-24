@@ -229,6 +229,13 @@ All lessons organized chronologically.
 
 ---
 
+### [[10-Lessons/2026-12-23 - Everyday Things & Time Words|23 Dec 2026]]
+**Topics**: No new grammar in the notes — vocabulary focus (방금 + past tense)
+
+**Vocabulary**: 37 items, 22 new (find, museum, bicycle, toothbrush, just now, early)
+
+---
+
 ## Summary by Grammar Area
 
 | Topic | Lesson(s) |
@@ -247,8 +254,8 @@ All lessons organized chronologically.
 
 ## Total Progress
 
-- **22 lessons** (18 Jun – 21 Dec 2026) + 1 practice session (13 Dec)
-- **~360+ vocabulary words**
+- **23 lessons** (18 Jun – 23 Dec 2026) + 1 practice session (13 Dec)
+- **~380+ vocabulary words**
 - **17+ major grammar topics**
 
 ---

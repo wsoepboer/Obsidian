@@ -25,7 +25,7 @@ Words that describe qualities, states, and feelings.
 | 귀엽다 | cute | 귀여워요 | 06-25 |
 | 비싸다 | expensive | 비싸요 | 09-27 |
 | 아늑하다 | cozy | 아늑해요 | 10-25 |
-| 평범하다 | normal | 평범해요 | 12-07 |
+| 평범하다 | normal | 평범해요 | 12-07, 12-23 |
 | 건강하다 | healthy | 건강해요 | 12-13 |
 | 완벽하다 | perfect | 완벽해요 | 12-13 |
 | 보통이다 | so-so / average | 보통이에요 | 12-15 |
@@ -42,7 +42,7 @@ Words that describe qualities, states, and feelings.
 | 작다 | small | 작아요 | 10-25, 12-09 |
 | 키가 크다 | tall (키 = height) | 키가 커요 | 10-25 |
 | 키 | height | — | 10-25 |
-| 멀다 | far | 멀어요 | 11-15 |
+| 멀다 | far | 멀어요 | 11-15, 12-23 |
 | 높다 | high | 높아요 | 12-07 |
 | 좁다 | narrow | 좁아요 | 12-07, 12-09, 12-15 |
 | 충분하다 | enough | 충분해요 | 12-15, 12-21 |
@@ -62,7 +62,7 @@ Words that describe qualities, states, and feelings.
 
 | Korean | English | Lesson |
 |--------|---------|--------|
-| 가장 | the most | 08-02, 12-09 |
+| 가장 | the most | 08-02, 12-09, 12-23 |
 | 다른 | different | 08-02 |
 
 ---
@@ -75,7 +75,7 @@ Words that describe qualities, states, and feelings.
 | 힘들다 | hard / tough | 힘들어요 | 08-09, 11-19 |
 | 배고프다 | hungry | 배고파요 | 09-27, 12-21 |
 | 바쁘다 | busy | 바빠요 | 09-27, 10-13 |
-| 한가하다 | I'm free | 한가해요 | 10-18 |
+| 한가하다 | I'm free | 한가해요 | 10-18, 12-23 |
 | 재밌다 | fun | 재밌어요 | 11-19 |
 | 즐겁다 | fun / enjoyable | 즐거워요 | 12-07, 12-09, 12-15, 12-21 |
 | 지루하다 | boring | 지루해요 | 12-15 |

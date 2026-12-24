@@ -24,6 +24,7 @@ Family members and professions.
 | 가족 | family | 09-20, 12-21 |
 | 남편 | husband | 10-13 |
 | 매형 | brother in law | 11-15, 12-09 |
+| 친부모 | biological parents | 12-23 |
 
 ---
 
