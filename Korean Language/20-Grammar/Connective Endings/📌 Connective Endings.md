@@ -13,6 +13,8 @@ Combines two actions or states without implying cause-effect.
 - 밥을 먹**고** 학교에 가요. (I eat and (then) go to school.)
 - 날씨가 맑**고** 따뜻해요. (The weather is clear and warm.)
 - 책을 읽**고** 숙제를 해요. (I read a book and do homework.)
+- 건물은 정말 높**고** 좁아요. (The buildings are really tall and narrow.) — [[10-Lessons/2026-12-07 - Travel Plans & Wanting To|7 Dec]]
+- 우리 학교는 크**고** 좋아요. (Our school is big and good.) — [[10-Lessons/2026-10-25 - Size & Description|25 Oct]]
 
 **Note**: -고 implies sequence (one after the other) but NOT necessarily that one causes the other.
 
@@ -27,6 +29,12 @@ Used when the **first clause causes or leads to the second clause**.
 - 배**가** 고파**서** 먹었어요. (I was hungry, **so** I ate.)
 - 비가 와**서** 밖에 안 나가요. (It rains, **so** I don't go outside.)
 - 피곤해**서** 쉬었어요. (I was tired, **so** I rested.)
+
+**From class** ([[10-Lessons/2026-12-21 - Reasons & Wanting To|21 Dec]]): take the 요 form and swap **요 → 서** (고파요 → 고파서, 해요 → 해서).
+
+- 저는 할머니를 만나**서** 행복해요. (I meet my grandma, **so** I'm happy.)
+- 영화표가 있어**서** 영화관에 가요. (I have a movie ticket, **so** I go to the cinema.)
+- 약속이 있어**서** 영화를 못 봐요. (I have an appointment, **so** I can't watch the movie.)
 
 **Critical limitation**: Cannot be followed by a **command or suggestion** (no imperatives). Use -(으)니까 for that.
 

@@ -57,6 +57,20 @@ Korean Language/
 | **2026-08-09 - Student Life & Study Vocabulary.md** | Lesson 7: Vocabulary only — campus/study items, stationery, wellbeing expressions |
 | **2026-08-15 - Location Particle 에.md** | Lesson 8: 장소 + 에 (existence, position, destination), position nouns, room/object vocab |
 | **2026-08-30 - 에 vs 에서.md** | Lesson 9: 에 vs. 에서 — existence/direction vs. action location |
+| **2026-09-03 - Places & Errands.md** | Lesson 10: Places & errands vocab (left/right, gym, post office) |
+| **2026-09-13 - Days, Months & Weekdays.md** | Lesson 11: Days, months, dates + 에 |
+| **2026-09-20 - Family & Frequency.md** | Lesson 12: Vocabulary — family, frequency adverbs |
+| **2026-09-27 - Travel & Daily Routine.md** | Lesson 13: 걸리다, travel & daily routine vocab |
+| **2026-10-13 - Weddings & Vacation.md** | Lesson 14: Vocabulary — weddings, vacation |
+| **2026-10-18 - Free Time & Daily Schedule.md** | Lesson 15: -을까요, -읍시다, 시간이 있다/없다, times of day, weeks |
+| **2026-10-25 - Size & Description.md** | Lesson 16: -고, ㅡ drop, size & description |
+| **2026-11-15 - Drinks & Catching Up.md** | Lesson 17: Counters 잔/병, 주세요, drinks |
+| **2026-11-19 - Must & Have Been To.md** | Lesson 18: -아/어야 돼요, -아/어 보다 |
+| **2026-12-07 - Travel Plans & Wanting To.md** | Lesson 19: -고 싶어요, -고 review, past with times |
+| **2026-12-09 - Taste & Review.md** | Lesson 20: Taste adjectives, review |
+| **2026-12-13 - Practice Session (voice).md** | Practice session (voice): conversation, goodbyes, tenses, counters |
+| **2026-12-15 - Food, Family & Routine.md** | Lesson 21: Food, family, daily routine vocabulary |
+| **2026-12-21 - Reasons & Wanting To.md** | Lesson 22: -아서/-어서, -고 싶어요 review |
 
 ---
 
@@ -223,10 +237,10 @@ dv.paragraph(`**Total markdown files:** ${files.length}`);
 - **Quick reference**: Use [[00-Home/Quick Reference]]
 
 **By proficiency**:
-- **Beginner**: Lessons 1–9 + Basic grammar (particles, verbs, numbers, place particles)
+- **Beginner**: Lessons 1–20 + Basic grammar (particles, verbs, numbers, place particles)
 - **Intermediate**: Advanced patterns + all vocabulary
 - **Advanced**: Special verbs, reported speech, passive/causative
 
 ---
 
-**Last updated**: 2026-08-30 | **Vault status**: Complete & comprehensive
+**Last updated**: 2026-12-21 | **Vault status**: Complete & comprehensive

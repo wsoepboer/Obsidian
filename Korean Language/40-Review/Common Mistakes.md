@@ -194,6 +194,64 @@ See: [[20-Grammar/Special Verbs/Negation|Negation rules]]
 
 ---
 
+## From Practice — 13 Dec 2026
+
+See [[10-Lessons/2026-12-13 - Practice Session (voice)|13 Dec practice session]] for the full list.
+
+### ❌ Mistake: 에서 with 가다
+
+- ❌ 저는 카페**에서** 가요.
+- ✓ 저는 카페**에** 가요. 그리고 카페**에서** 커피를 마셔요.
+
+**Why**: going is direction → 에; drinking is an action there → 에서.
+
+---
+
+### ❌ Mistake: Object particle with 있어요, number before the noun
+
+- ❌ 저는 서울에 두 친구를 있어요.
+- ✓ 저는 서울에 친구**가** 두 명 있어요. (I have two friends in Seoul.)
+
+**Why**: 있다 takes 이/가. Counting order is **noun + number + counter**.
+
+---
+
+### ❌ Mistake: Present tense for something already done
+
+- ❌ (after eating) 진짜 맛있어요. / 먹었었어요.
+- ✓ 진짜 맛있**었**어요. / 먹었어요.
+
+**Why**: finished → past. 었었 means "had done" (no longer true) — not plain past.
+
+---
+
+### ❌ Mistake: Forgetting the 보 + 아요 merge
+
+- ❌ 영화를 보요.
+- ✓ 영화를 **봐요**.
+
+---
+
+### ❌ Mistake: Sound-alike words
+
+| Meant | Said | Difference |
+|---|---|---|
+| 커피 (coffee) | 카페 (café) | keo-pi vs. ka-pe |
+| 빵 (bread) | 방 (room) | tense ㅃ: lips tight, no puff of air |
+| 어제 (yesterday) | 이제 (now) | eo-je vs. i-je |
+| 일해요 (work) | 읽어요 (read) | 하다 → 해요 |
+
+---
+
+### ❌ Mistake: 당신 for "you"
+
+- ❌ 당신은요?
+- ✓ 웨셀 씨는요? (use the person's name)
+
+**Why**: 당신 sounds stiff or confrontational face to face.
+
+---
+
 ## Quick Prevention Checklist
 
 - [ ] Did I use the right particle (은/는 vs. 이/가 vs. 을/를)?
@@ -205,6 +263,9 @@ See: [[20-Grammar/Special Verbs/Negation|Negation rules]]
 - [ ] For a place: did the verb pick 에 or 에서 correctly?
 - [ ] Person → 에게/한테, place → 에?
 - [ ] Did I leave 오늘/내일/지금 without 에?
+- [ ] With 있어요/없어요: 이/가 (not 을/를)?
+- [ ] Counting: noun + number + counter (커피 두 잔)?
+- [ ] Already happened? Past tense (맛있었어요)?
 
 ---
 

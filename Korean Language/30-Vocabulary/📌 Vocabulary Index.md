@@ -1,6 +1,6 @@
 # Vocabulary Index
 
-~190+ words organized by category.
+~360+ words organized by category.
 
 ---
 
@@ -14,7 +14,7 @@
 - [[30-Vocabulary/Places & Facilities|Places & Facilities]] – locations, buildings, rooms, spaces
 - [[30-Vocabulary/Position & Direction|Position & Direction]] – 위, 아래, 앞, 뒤, 옆, 사이
 - [[30-Vocabulary/Time & Expressions|Time & Expressions]] – time words, connectors
-- [[30-Vocabulary/Polite Phrases|Polite Phrases]] – greetings, thanks, apologies
+- [[30-Vocabulary/Polite Phrases|Polite Phrases]] – greetings, goodbyes by formality, thanks, apologies
 
 ---
 
@@ -31,6 +31,20 @@
 | [[10-Lessons/2026-08-09 - Student Life & Study Vocabulary\|9 Aug]] | 21 | 기숙사, 서점, 읽다, 재미있다 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 12 | 앞, 옆, 위, 아래, 사이, 침대 |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 10 | 방, 거실, 은행, 일하다, 올해 |
+| [[10-Lessons/2026-09-03 - Places & Errands\|3 Sep]] | 12 | 왼쪽, 오른쪽, 헬스장, 우산, 사다 |
+| [[10-Lessons/2026-09-13 - Days, Months & Weekdays\|13 Sep]] | 15 | 요일, 주말, 평일, 오전, 오후 |
+| [[10-Lessons/2026-09-20 - Family & Frequency\|20 Sep]] | 10 | 가족, 빵, 팀플, 가끔 |
+| [[10-Lessons/2026-09-27 - Travel & Daily Routine\|27 Sep]] | 21 | 기차, 걸리다, 일어나다, 바쁘다 |
+| [[10-Lessons/2026-10-13 - Weddings & Vacation\|13 Oct]] | 11 | 남편, 결혼식, 결혼하다, 방학 |
+| [[10-Lessons/2026-10-18 - Free Time & Daily Schedule\|18 Oct]] | 20 | 시간이 있다, 한가하다, 매일, 다음주 |
+| [[10-Lessons/2026-10-25 - Size & Description\|25 Oct]] | 9 | 마시다, 크다, 작다, 아늑하다 |
+| [[10-Lessons/2026-11-15 - Drinks & Catching Up\|15 Nov]] | 14 | 잔, 병, 술, 숙취, 주세요 |
+| [[10-Lessons/2026-11-19 - Must & Have Been To\|19 Nov]] | 12 | 롱디, 가 보다, 내년, 제 생각에는 |
+| [[10-Lessons/2026-12-07 - Travel Plans & Wanting To\|7 Dec]] | 25 | 건물, 높다, 좁다, 여행하다, 졸업하다 |
+| [[10-Lessons/2026-12-09 - Taste & Review\|9 Dec]] | 34 | 맛있다, 맵다, 싱겁다, 녹차, 설탕 |
+| [[10-Lessons/2026-12-13 - Practice Session (voice)\|13 Dec (practice)]] | 20 | 과일, 시장, 걷다, 배우다, 안녕히 가십시오 |
+| [[10-Lessons/2026-12-15 - Food, Family & Routine\|15 Dec]] | 29 | 식감, 할머니, 시키다, 지루하다, 요즘 |
+| [[10-Lessons/2026-12-21 - Reasons & Wanting To\|21 Dec]] | 22 | 만약, 숙제, 약속, 맛집, 고치다 |
 
 ---
 

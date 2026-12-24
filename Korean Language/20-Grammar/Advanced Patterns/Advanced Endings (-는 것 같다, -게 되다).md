@@ -99,6 +99,20 @@ Indicates **completion or finality**, often with a sense of regret, inevitabilit
 **Negation**: -고 싶지 않아요 (don't want to)
 - 가고 싶지 않아요. (I don't want to go.)
 
+**From class** ([[10-Lessons/2026-12-07 - Travel Plans & Wanting To|7 Dec]]): 저는 내년에 더 여행하고 싶어요. / 저는 내년에 졸업하고 싶어요.
+
+---
+
+## -아/어 보다 ("try / have been to")
+
+**Pattern**: Verb in 아/어 form + **보다**
+
+- Present: 한번 먹어 **봐요**. (Try eating it.)
+- Past = experience: 일본에 가 **봤어요**? (Have you been to Japan?)
+- Never: 일본에 **안** 가 봤어요. (I've never been to Japan.)
+
+Learned in [[10-Lessons/2026-11-19 - Must & Have Been To|19 Nov]].
+
 ---
 
 ## Quick Reference

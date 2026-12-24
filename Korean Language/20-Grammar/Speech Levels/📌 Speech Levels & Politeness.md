@@ -117,6 +117,19 @@ You can mix speech levels in a sentence, but the **final verb's politeness level
 
 ---
 
+## Goodbyes at Each Level
+
+| Level | Other person leaves | You leave |
+|---|---|---|
+| 합쇼체 (very formal) | 안녕히 가십시오 | 안녕히 계십시오 |
+| 해요체 (polite) | 안녕히 가세요 | 안녕히 계세요 |
+| 반말 (casual) | 잘 가 | 잘 있어 |
+| Friends, either way | 안녕 | 안녕 |
+
+"See you": 또 봐 / 나중에 봐 / 내일 봐 — add 요 for coworkers (내일 봐요). From [[10-Lessons/2026-12-13 - Practice Session (voice)|13 Dec practice]].
+
+---
+
 ## Common Mistakes
 
 ### ❌ Using 반말 (casual) with someone older/unfamiliar

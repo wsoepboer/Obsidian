@@ -10,8 +10,8 @@ Essential phrases for respectful communication and social interaction.
 |--------|---------|--------|
 | 만나서 반갑습니다 | nice to meet you | 07-19 |
 | 실례합니다 | excuse me | 07-19 |
-| 안녕히 가세요 | goodbye (to person leaving) | 07-19 |
-| 안녕히 계세요 | goodbye (to person staying) | 07-19 |
+| 안녕히 가세요 | goodbye (to person leaving) | 07-19, 12-13 |
+| 안녕히 계세요 | goodbye (to person staying) | 07-19, 12-13 |
 
 ---
 
@@ -52,6 +52,25 @@ Essential phrases for respectful communication and social interaction.
 | 잘 모르겠어요 | I don't know | 06-18 |
 | 요즘 잘 지내요? | How are you these days? | 08-09 |
 | 어때요? | How is it? / How about it? | 08-09 |
+| 잘 지냈어요? | How are you? | 11-15 |
+| 주세요 | please | 11-15 |
+| 아무것도 안 했어요 | do nothing | 12-09 |
+| 좋은 하루 보내세요 | have a good day | 12-13 |
+
+---
+
+## Goodbyes by Formality
+
+| Korean | English | Level | Lesson |
+|--------|---------|-------|--------|
+| 안녕히 가십시오 | goodbye (to person leaving) | very formal | 12-13 |
+| 안녕히 계십시오 | goodbye (to person staying) | very formal | 12-13 |
+| 잘 가(요) | bye (to person leaving) | casual | 12-13 |
+| 잘 있어(요) | bye (to person staying) | casual | 12-13 |
+| 안녕 | hi / bye | friends | 12-13 |
+| 또 봐(요) | see you again | casual (요 = coworkers) | 12-13 |
+| 나중에 봐(요) | see you later | casual (요 = coworkers) | 12-13 |
+| 내일 봐(요) | see you tomorrow | casual (요 = coworkers) | 12-13 |
 
 ---
 

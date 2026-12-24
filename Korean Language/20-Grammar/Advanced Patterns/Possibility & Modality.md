@@ -30,6 +30,9 @@ Vowel harmony: 받침 O → -을, 받침 X → -ㄹ
 - 공부해야 해요. (I **have to study**.)
 - 빨리 가야 해요. (I **have to go quickly**.)
 - 먹어야 돼요. (I **have to eat**.)
+- 일어나야 돼요. (I **have to wake up**.)
+
+**Shortcut from class** ([[10-Lessons/2026-11-19 - Must & Have Been To|19 Nov]]): take the 요 form, drop 요, add **야 돼요** — 해요 → 해야 돼요, 가요 → 가야 돼요.
 
 **Negation**: -(으)면 안 되다 ("must not")
 - 늦으면 안 돼요. (I **must not be late**.)
@@ -44,6 +47,9 @@ Vowel harmony: 받침 O → -을, 받침 X → -ㄹ
 - 갈 거예요. (I'll go. / I'm going to go.)
 - 공부할 거예요. (I'm going to study.)
 - 먹을 거예요. (I'm going to eat.)
+- 볼 거예요. (I'm going to watch.) / 들을 거예요. (듣다, ㄷ irregular)
+
+Rule: stem ends in a vowel → **ㄹ 거예요**; consonant → **을 거예요**; 하다 → **할 거예요**. Practised in [[10-Lessons/2026-12-13 - Practice Session (voice)|13 Dec]].
 
 Used for plans, intentions, or strong predictions.
 

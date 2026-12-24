@@ -102,6 +102,16 @@ Intermediate and advanced structures for more complex meanings.
 | [[10-Lessons/2026-08-02 - Indirect Objects & Exclusivity\|2 Aug]] | 에게/한테 with direct objects, -만 |
 | [[10-Lessons/2026-08-15 - Location Particle 에\|15 Aug]] | 장소 + 에, position nouns (위, 아래, 앞, 뒤, 옆, 사이) |
 | [[10-Lessons/2026-08-30 - 에 vs 에서\|30 Aug]] | 에 vs. 에서 — existence/direction vs. action |
+| [[10-Lessons/2026-09-13 - Days, Months & Weekdays\|13 Sep]] | Days, months and dates take 에 |
+| [[10-Lessons/2026-09-27 - Travel & Daily Routine\|27 Sep]] | 걸리다 (it takes time), 왜냐하면 |
+| [[10-Lessons/2026-10-18 - Free Time & Daily Schedule\|18 Oct]] | -을까요 (shall we), -읍시다 (let's), 시간이 있다/없다, meal words as times of day |
+| [[10-Lessons/2026-10-25 - Size & Description\|25 Oct]] | -고 (and), ㅡ drop (크다 → 커요), 키가 크다 |
+| [[10-Lessons/2026-11-15 - Drinks & Catching Up\|15 Nov]] | Counters 잔 / 병, 주세요 |
+| [[10-Lessons/2026-11-19 - Must & Have Been To\|19 Nov]] | -아/어야 돼요 (must), -아/어 보다 (have been to) |
+| [[10-Lessons/2026-12-07 - Travel Plans & Wanting To\|7 Dec]] | -고 싶어요 (want to), -고 review, past tense with times |
+| [[10-Lessons/2026-12-09 - Taste & Review\|9 Dec]] | Taste adjectives, ㅂ irregular (맵다 → 매워요) |
+| [[10-Lessons/2026-12-13 - Practice Session (voice)\|13 Dec (practice)]] | Present/past/future review, ㄷ irregular, goodbye levels, counters |
+| [[10-Lessons/2026-12-21 - Reasons & Wanting To\|21 Dec]] | -아서/-어서 (so), -고 싶어요 review |
 
 ---
 
